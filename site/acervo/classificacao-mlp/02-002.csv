@@ -1,0 +1,5 @@
+Classe;Normal Weight;Obese;Overweight;Underweight
+Normal Weight;7;0;0;0
+Obese;0;3;0;0
+Overweight;0;0;5;0
+Underweight;0;0;0;12

@@ -1,0 +1,43 @@
+name: Publicar MENEGUELI
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Conferir a edição estática
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -f site/index.html
+          test -f site/en/index.html
+          test "$(cat site/CNAME)" = rogeriomenegueli.com.br
+          test -z "$(find site -type l -print -quit)"
+          test -z "$(find site/acervo -name '*.txt' -print -quit)"
+          test -z "$(find site -type f \( -iname '*.map' -o -iname '*.ts' -o -iname '*.json' -o -iname '*.md' -o -iname '*.zip' -o -iname '.env*' \) -print -quit)"
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: ./site
+  deploy:
+    needs: prepare
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.release.outputs.page_url }}
+    steps:
+      - name: Publicar a edição estática
+        id: release
+        uses: actions/deploy-pages@v4

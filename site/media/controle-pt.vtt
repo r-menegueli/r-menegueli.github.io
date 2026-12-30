@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.800
+Nível calculado para cada entrada com o controlador reiniciado
+
+00:00:04.800 --> 00:00:09.600
+Comando inicial do inversor em função da corrente
+
+00:00:09.600 --> 00:00:14.400
+Falha de entrada abaixo de 3,6 mA ou acima de 21 mA

@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.800
+Level for each input with a freshly initialised controller
+
+00:00:04.800 --> 00:00:09.600
+Initial drive command as a function of input current
+
+00:00:09.600 --> 00:00:14.400
+Input fault below 3.6 mA or above 21 mA

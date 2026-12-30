@@ -1,0 +1,181 @@
+scene;permit;failure;protocol;confirmed;requested;result;verified;vida;observacoes;achados;passos_conferidos
+misto;valida;normal;paralelo;2;2;controlado;8;True;2;3;31
+misto;valida;normal;sequencial;2;2;controlado;11;True;2;3;31
+misto;valida;timeout;paralelo;1;2;sem confirmação;;True;0;3;31
+misto;valida;timeout;sequencial;0;1;sem confirmação;;True;0;3;31
+misto;valida;ineficaz;paralelo;2;2;persiste;;True;2;3;31
+misto;valida;ineficaz;sequencial;2;2;persiste;;True;2;3;31
+misto;valida;cego;paralelo;2;2;inconclusivo;;True;2;3;31
+misto;valida;cego;sequencial;2;2;inconclusivo;;True;2;3;31
+misto;valida;recidiva;paralelo;2;2;persiste;;True;2;3;31
+misto;valida;recidiva;sequencial;2;2;persiste;;True;2;3;31
+misto;expirada;normal;paralelo;2;2;controlado;8;True;2;3;31
+misto;expirada;normal;sequencial;2;2;controlado;11;True;2;3;31
+misto;expirada;timeout;paralelo;1;2;sem confirmação;;True;0;3;31
+misto;expirada;timeout;sequencial;0;1;sem confirmação;;True;0;3;31
+misto;expirada;ineficaz;paralelo;2;2;persiste;;True;2;3;31
+misto;expirada;ineficaz;sequencial;2;2;persiste;;True;2;3;31
+misto;expirada;cego;paralelo;2;2;inconclusivo;;True;2;3;31
+misto;expirada;cego;sequencial;2;2;inconclusivo;;True;2;3;31
+misto;expirada;recidiva;paralelo;2;2;persiste;;True;2;3;31
+misto;expirada;recidiva;sequencial;2;2;persiste;;True;2;3;31
+misto;outra;normal;paralelo;2;2;controlado;8;True;2;3;31
+misto;outra;normal;sequencial;2;2;controlado;11;True;2;3;31
+misto;outra;timeout;paralelo;1;2;sem confirmação;;True;0;3;31
+misto;outra;timeout;sequencial;0;1;sem confirmação;;True;0;3;31
+misto;outra;ineficaz;paralelo;2;2;persiste;;True;2;3;31
+misto;outra;ineficaz;sequencial;2;2;persiste;;True;2;3;31
+misto;outra;cego;paralelo;2;2;inconclusivo;;True;2;3;31
+misto;outra;cego;sequencial;2;2;inconclusivo;;True;2;3;31
+misto;outra;recidiva;paralelo;2;2;persiste;;True;2;3;31
+misto;outra;recidiva;sequencial;2;2;persiste;;True;2;3;31
+misto;ausente;normal;paralelo;2;2;controlado;8;True;2;3;31
+misto;ausente;normal;sequencial;2;2;controlado;11;True;2;3;31
+misto;ausente;timeout;paralelo;1;2;sem confirmação;;True;0;3;31
+misto;ausente;timeout;sequencial;0;1;sem confirmação;;True;0;3;31
+misto;ausente;ineficaz;paralelo;2;2;persiste;;True;2;3;31
+misto;ausente;ineficaz;sequencial;2;2;persiste;;True;2;3;31
+misto;ausente;cego;paralelo;2;2;inconclusivo;;True;2;3;31
+misto;ausente;cego;sequencial;2;2;inconclusivo;;True;2;3;31
+misto;ausente;recidiva;paralelo;2;2;persiste;;True;2;3;31
+misto;ausente;recidiva;sequencial;2;2;persiste;;True;2;3;31
+entrada;valida;normal;paralelo;0;0;autorizado;;False;0;1;31
+entrada;valida;normal;sequencial;0;0;autorizado;;False;0;1;31
+entrada;valida;timeout;paralelo;0;0;autorizado;;False;0;1;31
+entrada;valida;timeout;sequencial;0;0;autorizado;;False;0;1;31
+entrada;valida;ineficaz;paralelo;0;0;autorizado;;False;0;1;31
+entrada;valida;ineficaz;sequencial;0;0;autorizado;;False;0;1;31
+entrada;valida;cego;paralelo;0;0;autorizado;;False;0;1;31
+entrada;valida;cego;sequencial;0;0;autorizado;;False;0;1;31
+entrada;valida;recidiva;paralelo;0;0;autorizado;;False;0;1;31
+entrada;valida;recidiva;sequencial;0;0;autorizado;;False;0;1;31
+entrada;expirada;normal;paralelo;2;2;controlado;8;False;2;1;31
+entrada;expirada;normal;sequencial;2;2;controlado;11;False;2;1;31
+entrada;expirada;timeout;paralelo;1;2;sem confirmação;;False;0;1;31
+entrada;expirada;timeout;sequencial;0;1;sem confirmação;;False;0;1;31
+entrada;expirada;ineficaz;paralelo;2;2;persiste;;False;2;1;31
+entrada;expirada;ineficaz;sequencial;2;2;persiste;;False;2;1;31
+entrada;expirada;cego;paralelo;2;2;inconclusivo;;False;2;1;31
+entrada;expirada;cego;sequencial;2;2;inconclusivo;;False;2;1;31
+entrada;expirada;recidiva;paralelo;2;2;persiste;;False;2;1;31
+entrada;expirada;recidiva;sequencial;2;2;persiste;;False;2;1;31
+entrada;outra;normal;paralelo;2;2;controlado;8;False;2;1;31
+entrada;outra;normal;sequencial;2;2;controlado;11;False;2;1;31
+entrada;outra;timeout;paralelo;1;2;sem confirmação;;False;0;1;31
+entrada;outra;timeout;sequencial;0;1;sem confirmação;;False;0;1;31
+entrada;outra;ineficaz;paralelo;2;2;persiste;;False;2;1;31
+entrada;outra;ineficaz;sequencial;2;2;persiste;;False;2;1;31
+entrada;outra;cego;paralelo;2;2;inconclusivo;;False;2;1;31
+entrada;outra;cego;sequencial;2;2;inconclusivo;;False;2;1;31
+entrada;outra;recidiva;paralelo;2;2;persiste;;False;2;1;31
+entrada;outra;recidiva;sequencial;2;2;persiste;;False;2;1;31
+entrada;ausente;normal;paralelo;2;2;controlado;8;False;2;1;31
+entrada;ausente;normal;sequencial;2;2;controlado;11;False;2;1;31
+entrada;ausente;timeout;paralelo;1;2;sem confirmação;;False;0;1;31
+entrada;ausente;timeout;sequencial;0;1;sem confirmação;;False;0;1;31
+entrada;ausente;ineficaz;paralelo;2;2;persiste;;False;2;1;31
+entrada;ausente;ineficaz;sequencial;2;2;persiste;;False;2;1;31
+entrada;ausente;cego;paralelo;2;2;inconclusivo;;False;2;1;31
+entrada;ausente;cego;sequencial;2;2;inconclusivo;;False;2;1;31
+entrada;ausente;recidiva;paralelo;2;2;persiste;;False;2;1;31
+entrada;ausente;recidiva;sequencial;2;2;persiste;;False;2;1;31
+intrusao;ausente;normal;paralelo;2;2;controlado;8;False;2;1;31
+intrusao;ausente;normal;sequencial;2;2;controlado;11;False;2;1;31
+intrusao;ausente;timeout;paralelo;1;2;sem confirmação;;False;0;1;31
+intrusao;ausente;timeout;sequencial;0;1;sem confirmação;;False;0;1;31
+intrusao;ausente;ineficaz;paralelo;2;2;persiste;;False;2;1;31
+intrusao;ausente;ineficaz;sequencial;2;2;persiste;;False;2;1;31
+intrusao;ausente;cego;paralelo;2;2;inconclusivo;;False;2;1;31
+intrusao;ausente;cego;sequencial;2;2;inconclusivo;;False;2;1;31
+intrusao;ausente;recidiva;paralelo;2;2;persiste;;False;2;1;31
+intrusao;ausente;recidiva;sequencial;2;2;persiste;;False;2;1;31
+impacto;ausente;normal;paralelo;2;2;controlado;8;False;2;1;31
+impacto;ausente;normal;sequencial;2;2;controlado;11;False;2;1;31
+impacto;ausente;timeout;paralelo;1;2;sem confirmação;;False;0;1;31
+impacto;ausente;timeout;sequencial;0;1;sem confirmação;;False;0;1;31
+impacto;ausente;ineficaz;paralelo;2;2;persiste;;False;2;1;31
+impacto;ausente;ineficaz;sequencial;2;2;persiste;;False;2;1;31
+impacto;ausente;cego;paralelo;2;2;inconclusivo;;False;2;1;31
+impacto;ausente;cego;sequencial;2;2;inconclusivo;;False;2;1;31
+impacto;ausente;recidiva;paralelo;2;2;persiste;;False;2;1;31
+impacto;ausente;recidiva;sequencial;2;2;persiste;;False;2;1;31
+fogo;ausente;normal;paralelo;2;2;controlado;8;True;2;2;31
+fogo;ausente;normal;sequencial;2;2;controlado;11;True;2;2;31
+fogo;ausente;timeout;paralelo;1;2;sem confirmação;;True;0;2;31
+fogo;ausente;timeout;sequencial;0;1;sem confirmação;;True;0;2;31
+fogo;ausente;ineficaz;paralelo;2;2;persiste;;True;2;2;31
+fogo;ausente;ineficaz;sequencial;2;2;persiste;;True;2;2;31
+fogo;ausente;cego;paralelo;2;2;inconclusivo;;True;2;2;31
+fogo;ausente;cego;sequencial;2;2;inconclusivo;;True;2;2;31
+fogo;ausente;recidiva;paralelo;2;2;persiste;;True;2;2;31
+fogo;ausente;recidiva;sequencial;2;2;persiste;;True;2;2;31
+gas;ausente;normal;paralelo;2;2;controlado;8;True;2;2;31
+gas;ausente;normal;sequencial;2;2;controlado;11;True;2;2;31
+gas;ausente;timeout;paralelo;1;2;sem confirmação;;True;0;2;31
+gas;ausente;timeout;sequencial;0;1;sem confirmação;;True;0;2;31
+gas;ausente;ineficaz;paralelo;2;2;persiste;;True;2;2;31
+gas;ausente;ineficaz;sequencial;2;2;persiste;;True;2;2;31
+gas;ausente;cego;paralelo;2;2;inconclusivo;;True;2;2;31
+gas;ausente;cego;sequencial;2;2;inconclusivo;;True;2;2;31
+gas;ausente;recidiva;paralelo;2;2;persiste;;True;2;2;31
+gas;ausente;recidiva;sequencial;2;2;persiste;;True;2;2;31
+agua;ausente;normal;paralelo;2;2;controlado;8;False;2;1;31
+agua;ausente;normal;sequencial;2;2;controlado;11;False;2;1;31
+agua;ausente;timeout;paralelo;1;2;sem confirmação;;False;0;1;31
+agua;ausente;timeout;sequencial;0;1;sem confirmação;;False;0;1;31
+agua;ausente;ineficaz;paralelo;2;2;persiste;;False;2;1;31
+agua;ausente;ineficaz;sequencial;2;2;persiste;;False;2;1;31
+agua;ausente;cego;paralelo;2;2;inconclusivo;;False;2;1;31
+agua;ausente;cego;sequencial;2;2;inconclusivo;;False;2;1;31
+agua;ausente;recidiva;paralelo;2;2;persiste;;False;2;1;31
+agua;ausente;recidiva;sequencial;2;2;persiste;;False;2;1;31
+eletrico;ausente;normal;paralelo;2;2;controlado;8;True;2;1;31
+eletrico;ausente;normal;sequencial;2;2;controlado;11;True;2;1;31
+eletrico;ausente;timeout;paralelo;1;2;sem confirmação;;True;0;1;31
+eletrico;ausente;timeout;sequencial;0;1;sem confirmação;;True;0;1;31
+eletrico;ausente;ineficaz;paralelo;2;2;persiste;;True;2;1;31
+eletrico;ausente;ineficaz;sequencial;2;2;persiste;;True;2;1;31
+eletrico;ausente;cego;paralelo;2;2;inconclusivo;;True;2;1;31
+eletrico;ausente;cego;sequencial;2;2;inconclusivo;;True;2;1;31
+eletrico;ausente;recidiva;paralelo;2;2;persiste;;True;2;1;31
+eletrico;ausente;recidiva;sequencial;2;2;persiste;;True;2;1;31
+queda;ausente;normal;paralelo;2;2;controlado;8;False;2;2;31
+queda;ausente;normal;sequencial;2;2;controlado;11;False;2;2;31
+queda;ausente;timeout;paralelo;1;2;sem confirmação;;False;0;2;31
+queda;ausente;timeout;sequencial;0;1;sem confirmação;;False;0;2;31
+queda;ausente;ineficaz;paralelo;2;2;persiste;;False;2;2;31
+queda;ausente;ineficaz;sequencial;2;2;persiste;;False;2;2;31
+queda;ausente;cego;paralelo;2;2;inconclusivo;;False;2;2;31
+queda;ausente;cego;sequencial;2;2;inconclusivo;;False;2;2;31
+queda;ausente;recidiva;paralelo;2;2;persiste;;False;2;2;31
+queda;ausente;recidiva;sequencial;2;2;persiste;;False;2;2;31
+evacuacao;ausente;normal;paralelo;2;2;controlado;8;True;2;1;31
+evacuacao;ausente;normal;sequencial;2;2;controlado;11;True;2;1;31
+evacuacao;ausente;timeout;paralelo;1;2;sem confirmação;;True;0;1;31
+evacuacao;ausente;timeout;sequencial;0;1;sem confirmação;;True;0;1;31
+evacuacao;ausente;ineficaz;paralelo;2;2;persiste;;True;2;1;31
+evacuacao;ausente;ineficaz;sequencial;2;2;persiste;;True;2;1;31
+evacuacao;ausente;cego;paralelo;2;2;inconclusivo;;True;2;1;31
+evacuacao;ausente;cego;sequencial;2;2;inconclusivo;;True;2;1;31
+evacuacao;ausente;recidiva;paralelo;2;2;persiste;;True;2;1;31
+evacuacao;ausente;recidiva;sequencial;2;2;persiste;;True;2;1;31
+defeito;ausente;normal;paralelo;2;2;controlado;8;True;2;1;31
+defeito;ausente;normal;sequencial;2;2;controlado;11;True;2;1;31
+defeito;ausente;timeout;paralelo;1;2;sem confirmação;;True;0;1;31
+defeito;ausente;timeout;sequencial;0;1;sem confirmação;;True;0;1;31
+defeito;ausente;ineficaz;paralelo;2;2;persiste;;True;2;1;31
+defeito;ausente;ineficaz;sequencial;2;2;persiste;;True;2;1;31
+defeito;ausente;cego;paralelo;2;2;inconclusivo;;True;2;1;31
+defeito;ausente;cego;sequencial;2;2;inconclusivo;;True;2;1;31
+defeito;ausente;recidiva;paralelo;2;2;persiste;;True;2;1;31
+defeito;ausente;recidiva;sequencial;2;2;persiste;;True;2;1;31
+divergencia;ausente;normal;paralelo;2;2;controlado;8;True;2;1;31
+divergencia;ausente;normal;sequencial;2;2;controlado;11;True;2;1;31
+divergencia;ausente;timeout;paralelo;1;2;sem confirmação;;True;0;1;31
+divergencia;ausente;timeout;sequencial;0;1;sem confirmação;;True;0;1;31
+divergencia;ausente;ineficaz;paralelo;2;2;persiste;;True;2;1;31
+divergencia;ausente;ineficaz;sequencial;2;2;persiste;;True;2;1;31
+divergencia;ausente;cego;paralelo;2;2;inconclusivo;;True;2;1;31
+divergencia;ausente;cego;sequencial;2;2;inconclusivo;;True;2;1;31
+divergencia;ausente;recidiva;paralelo;2;2;persiste;;True;2;1;31
+divergencia;ausente;recidiva;sequencial;2;2;persiste;;True;2;1;31

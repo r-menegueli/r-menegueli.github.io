@@ -1,0 +1,43 @@
+codigo;nome;tipo;anunciado;status;atual_api_dec;maximo_se_continuo;tentativas
+0x02;Indicador de novo valor;enumerado;True;respondeu;1;;1
+0x04;Restaurar padrões de fábrica;somente escrita;True;não consultado;;;0
+0x0B;Incremento da temperatura de cor;metadado;False;falhou;;;1
+0x0C;Solicitação da temperatura de cor;contínuo;False;respondeu;70;255;1
+0x10;Brilho;contínuo;True;respondeu;100;100;1
+0x12;Contraste;contínuo;True;respondeu;50;100;1
+0x14;Predefinição de cor;enumerado;True;respondeu;5;;1
+0x16;Ganho de vermelho;contínuo;True;respondeu;50;100;1
+0x18;Ganho de verde;contínuo;True;respondeu;47;100;1
+0x1A;Ganho de azul;contínuo;True;respondeu;22;100;1
+0x52;Controle ativo (fila de eventos);leitura consome evento;True;não consultado;;;0
+0x59;Saturação de vermelho;contínuo;False;falhou;;;1
+0x5A;Saturação de amarelo;contínuo;False;falhou;;;1
+0x5B;Saturação de verde;contínuo;False;falhou;;;1
+0x5C;Saturação de ciano;contínuo;False;falhou;;;1
+0x5D;Saturação de azul;contínuo;False;falhou;;;1
+0x5E;Saturação de magenta;contínuo;False;falhou;;;1
+0x60;Seleção da entrada;enumerado;True;respondeu;18;;1
+0x62;Volume de áudio;contínuo;True;respondeu;50;100;1
+0x6B;Nível da retroiluminação branca;contínuo;False;falhou;;;1
+0x86;Escalonamento da imagem;enumerado;False;falhou;;;1
+0x8A;Saturação global;contínuo;False;falhou;;;1
+0x8D;Mudo/blanking de áudio;enumerado;True;respondeu;2;;1
+0x90;Matiz global;contínuo;False;falhou;;;1
+0x9B;Matiz de vermelho;contínuo;False;falhou;;;1
+0x9C;Matiz de amarelo;contínuo;False;falhou;;;1
+0x9D;Matiz de verde;contínuo;False;falhou;;;1
+0x9E;Matiz de ciano;contínuo;False;falhou;;;1
+0x9F;Matiz de azul;contínuo;False;falhou;;;1
+0xA0;Matiz de magenta;contínuo;False;falhou;;;1
+0xAC;Frequência horizontal;metadado;True;respondeu;17028;;1
+0xAE;Frequência vertical;metadado;True;respondeu;10000;;1
+0xB2;Arranjo de subpixels;enumerado;True;respondeu;1;;1
+0xB6;Tecnologia do monitor;enumerado;True;respondeu;3;;1
+0xC6;Identificador de aplicação;metadado;True;respondeu;111;;1
+0xC8;Identificador do controlador;metadado;True;respondeu;18;;1
+0xC9;Nível de firmware;metadado;True;respondeu;2845;;1
+0xCC;Idioma do OSD;enumerado;True;respondeu;14;;1
+0xD6;Modo de energia;enumerado;True;respondeu;1;;1
+0xDB;Modo de imagem;enumerado;False;falhou;;;1
+0xDC;Aplicação/perfil do monitor;enumerado;False;falhou;;;1
+0xDF;Versão do MCCS;metadado;True;respondeu;514;;1
